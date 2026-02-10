@@ -38,7 +38,7 @@ const DateInvitation: React.FC = () => {
             gravity: 0.5,
             decay: 0.94,
             startVelocity: 30,
-            shapes: ['circle'], // We can't easily do heart shapes with standard canvas-confetti without complex bits, so we use colored circles for now or custom shapes if we wanted to get fancy
+            shapes: ['circle' as confetti.Shape], // We can't easily do heart shapes with standard canvas-confetti without complex bits, so we use colored circles for now or custom shapes if we wanted to get fancy
             colors: ['#8B1538', '#E8B4B8', '#FFE5E9']
         };
 
