@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Our Love Story Timeline</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#cf1754",
+                        "gold": "#D4AF37",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#211116",
+                        "card-bg": "#ffffff",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "serif": ["'Playfair Display'", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .timeline-line {
+            background: linear-gradient(to bottom, #cf175420 0%, #cf1754 10%, #cf1754 90%, #cf175420 100%);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200 min-h-screen">
+    <!-- Header Section -->
+    <header
+        class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <a href="index.html" class="text-primary hover:opacity-80 transition-opacity">
+                    <span class="material-icons">arrow_back</span>
+                </a>
+                <div class="flex flex-col">
+                    <h1 class="text-3xl md:text-4xl font-serif font-bold text-primary italic leading-none">Our Love
+                        Story</h1>
+                    <p class="text-xs md:text-sm tracking-widest uppercase opacity-70 mt-1">A journey through time &amp;
+                        memories</p>
+                </div>
+            </div>
+            <button
+                class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-lg shadow-primary/20 flex items-center gap-2 group">
+                <span class="material-icons text-sm">arrow_downward</span>
+                Jump to Latest
+            </button>
+        </div>
+    </header>
+    <main class="max-w-7xl mx-auto px-6 py-16 relative">
+        <!-- Central Timeline Line -->
+        <div class="absolute left-1/2 transform -translate-x-1/2 w-0.5 h-full timeline-line hidden md:block"></div>
+        <div class="space-y-12 md:space-y-24 relative">
+            <!-- Event 1: Right -->
+            <div class="relative flex flex-col md:flex-row items-center justify-between">
+                <div class="w-full md:w-[45%] order-2 md:order-1"></div>
+                <div
+                    class="absolute left-1/2 transform -translate-x-1/2 z-10 hidden md:flex items-center justify-center">
+                    <div class="w-4 h-4 rounded-full bg-primary ring-8 ring-primary/10"></div>
+                </div>
+                <div class="w-full md:w-[45%] order-1 md:order-2">
+                    <div
+                        class="bg-white dark:bg-slate-800/50 p-6 md:p-8 rounded-xl shadow-xl border border-primary/5 hover:border-primary/20 transition-all group">
+                        <span class="text-primary font-bold text-sm tracking-wider uppercase mb-2 block">June 14,
+                            2022</span>
+                        <h2 class="text-2xl md:text-3xl font-serif font-bold text-slate-900 dark:text-white mb-4">The
+                            First Hello</h2>
+                        <div class="rounded-lg overflow-hidden mb-6 aspect-video bg-slate-100">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="A cozy coffee shop setting with warm lighting"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpF_ZnfQmqWP7CC0nLU6n9BlYC6V-4YL0Xz0Q0Ci6EKmgHwHMLkppDLAdLZiBRwmMs1kZqT231n9Nr7d2Iq4QtfKCg9Stdp7vW8GK4t4GSziAtghkasf8zD9zDPuzC1CWmgvVg7JBxVRlYXq77Zqi64pryl1UoorVUJtol63pXCX8rbFtShlRD8Yugq6wbVj0S3SJxdjVJ_RlAH1UZFKgsfZLQOr9eQrmXGFDKPNO8QFAe8Kl0MqbfIMB5-YacupC4P3DUl-vkunI" />
+                        </div>
+                        <p class="leading-relaxed text-slate-600 dark:text-slate-300">It started in that small corner
+                            bakery on 5th Street. You were reading a book, and I couldn't help but notice the way you
+                            laughed at a particular page. One coffee later, and I knew this was special.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Event 2: Left -->
+            <div class="relative flex flex-col md:flex-row items-center justify-between">
+                <div class="w-full md:w-[45%]">
+                    <div
+                        class="bg-white dark:bg-slate-800/50 p-6 md:p-8 rounded-xl shadow-xl border border-primary/5 hover:border-primary/20 transition-all group text-right">
+                        <span class="text-primary font-bold text-sm tracking-wider uppercase mb-2 block">August 05,
+                            2022</span>
+                        <h2
+                            class="text-2xl md:text-3xl font-serif font-bold text-slate-900 dark:text-white mb-4 text-right">
+                            Our First Trip</h2>
+                        <div class="rounded-lg overflow-hidden mb-6 aspect-video bg-slate-100">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Sunset at a rocky beach with crashing waves"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuACwx7MQSrEqMfZOlA_-cDWmfKWoPdQt1qWo9zYFTvMVPc8oBHbYKykc_JhvNLRs40RaYp7KcaIRkI3YYAm44iw2K-PN40v7-enxxsGK4cj8jRbrF0NCa4e1beH-QyFw9ES2KFzJ0I9cdEcs84Jtv-gnNRMOA507IkX4xGjgDJ1pReEtlP9hADdHzcX9OVKZoT5yXE0omH3DEZTYMV4Lw1GkbjuNYekQd2OYK5zyxINyxBHVq2vANs9LF-lZ4PHRNmCS38mfRFHaLo" />
+                        </div>
+                        <p class="leading-relaxed text-slate-600 dark:text-slate-300">Driving down the coast with the
+                            windows down and our favorite playlist on repeat. We spent hours talking about everything
+                            and nothing at all under the starlit sky.</p>
+                    </div>
+                </div>
+                <div
+                    class="absolute left-1/2 transform -translate-x-1/2 z-10 hidden md:flex items-center justify-center">
+                    <div class="w-4 h-4 rounded-full bg-primary ring-8 ring-primary/10"></div>
+                </div>
+                <div class="w-full md:w-[45%]"></div>
+            </div>
+            <!-- Special Anniversary Node: Center -->
+            <div class="relative flex flex-col items-center justify-center my-16">
+                <div class="z-20 flex flex-col items-center">
+                    <div
+                        class="w-12 h-12 rounded-full bg-gold shadow-lg shadow-gold/40 flex items-center justify-center ring-8 ring-background-light dark:ring-background-dark mb-4">
+                        <span class="material-icons text-white">star</span>
+                    </div>
+                    <div class="bg-gold/10 backdrop-blur-sm px-6 py-2 rounded-full border border-gold/30">
+                        <span class="text-gold font-bold font-serif text-xl tracking-wide uppercase">First
+                            Anniversary</span>
+                    </div>
+                    <p class="mt-4 font-serif italic text-lg text-slate-500 max-w-md text-center">"One year down, a
+                        lifetime to go. Every moment with you feels like a dream."</p>
+                </div>
+            </div>
+            <!-- Event 3: Right -->
+            <div class="relative flex flex-col md:flex-row items-center justify-between">
+                <div class="w-full md:w-[45%] order-2 md:order-1"></div>
+                <div
+                    class="absolute left-1/2 transform -translate-x-1/2 z-10 hidden md:flex items-center justify-center">
+                    <div class="w-4 h-4 rounded-full bg-primary ring-8 ring-primary/10"></div>
+                </div>
+                <div class="w-full md:w-[45%] order-1 md:order-2">
+                    <div
+                        class="bg-white dark:bg-slate-800/50 p-6 md:p-8 rounded-xl shadow-xl border border-primary/5 hover:border-primary/20 transition-all group">
+                        <span class="text-primary font-bold text-sm tracking-wider uppercase mb-2 block">November 22,
+                            2023</span>
+                        <h2 class="text-2xl md:text-3xl font-serif font-bold text-slate-900 dark:text-white mb-4">Moving
+                            In Together</h2>
+                        <div class="rounded-lg overflow-hidden mb-6 aspect-video bg-slate-100">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Unpacked cardboard boxes in a bright new apartment"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNum3j8ejG8tVkiZvm8jjhcY02LXvO-_vFGq7cgh_2lgkJsguL-b2oslJrPVp1jbK8G5xkSbdEoOBHM_HpauGv9YoKKMtMCIiwSRcXlGl8YX8gcWLNhisYFJM69I7lpx0SzIrBl7zzP0a0YDLc3x6tDxu77jDS9p2Aby6s6zcneWWmhX0fhvAw_yXs3IHUeSue1PHkZ6dL4vfqwrryT0rp4rML7o_3GLyYzAcQmWJrkP0q-7h_WagKcg-BFhr0I3KJxQqXiy1tFg0" />
+                        </div>
+                        <p class="leading-relaxed text-slate-600 dark:text-slate-300">Surrounded by boxes and bubble
+                            wrap, we ate pizza on the floor of our new living room. It didn't feel like a house yet, but
+                            with you there, it already felt like home.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Event 4: Left -->
+            <div class="relative flex flex-col md:flex-row items-center justify-between">
+                <div class="w-full md:w-[45%]">
+                    <div
+                        class="bg-white dark:bg-slate-800/50 p-6 md:p-8 rounded-xl shadow-xl border border-primary/5 hover:border-primary/20 transition-all group text-right">
+                        <span class="text-primary font-bold text-sm tracking-wider uppercase mb-2 block">February 14,
+                            2024</span>
+                        <h2
+                            class="text-2xl md:text-3xl font-serif font-bold text-slate-900 dark:text-white mb-4 text-right">
+                            The Proposal</h2>
+                        <div class="rounded-lg overflow-hidden mb-6 aspect-video bg-slate-100">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="A candlelit dinner with rose petals on the table"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuLx6ZLwFOcvGdoj1Fo2_gz64S_gJEP_11O4Ki9TmyStqMt_OagdH96SjIrz7lIA_DUnEnWvKrFYARZURxdU5idN5gpyTrh_7bF9CYrRzpOdWNYeqalFabOalL7z-8YY4aip4FelpFw_eKWQdI5XygmFs3OMQL8zClzjr9_iSa8T3ZybPyi2jCJzu-ue93cqFZmsr12U8dMHBp1W-55CC0P8SCQg3KlA9dobASr1eXXc3F_AQLCYZSCDlU_bfOmwbUsjrJYFWu0AQ" />
+                        </div>
+                        <p class="leading-relaxed text-slate-600 dark:text-slate-300">Under the winter moon, I asked the
+                            most important question of my life. Your "Yes" was the most beautiful sound I've ever heard.
+                            Our forever started that night.</p>
+                    </div>
+                </div>
+                <div
+                    class="absolute left-1/2 transform -translate-x-1/2 z-10 hidden md:flex items-center justify-center">
+                    <div class="w-4 h-4 rounded-full bg-gold ring-8 ring-gold/10"></div>
+                </div>
+                <div class="w-full md:w-[45%]"></div>
+            </div>
+            <!-- Upcoming: Center -->
+            <div class="relative flex flex-col items-center justify-center pt-24 pb-12">
+                <div class="text-center">
+                    <div class="inline-block p-4 rounded-full bg-primary/5 border border-primary/20 mb-6">
+                        <span class="material-icons text-primary text-4xl">favorite</span>
+                    </div>
+                    <h3 class="text-2xl font-serif italic text-slate-400">To be continued...</h3>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-slate-900 border-t border-primary/10 py-12 mt-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6 md:gap-12">
+                <a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors font-medium"
+                    href="index.html">Home</a>
+                <div class="hidden md:block w-px h-4 bg-slate-300 dark:bg-slate-700"></div>
+                <a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors font-medium"
+                    href="love-notes.html">Love Notes</a>
+                <div class="hidden md:block w-px h-4 bg-slate-300 dark:bg-slate-700"></div>
+                <a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors font-medium"
+                    href="#">Memories</a>
+                <div class="hidden md:block w-px h-4 bg-slate-300 dark:bg-slate-700"></div>
+                <a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors font-medium"
+                    href="#">The Gallery</a>
+            </div>
+            <div class="mt-12 text-center text-slate-400 text-sm">
+                <p>© 2024 Our Love Story. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Floating Jump to Top -->
+    <div class="fixed bottom-8 right-8 z-40">
+        <button
+            class="bg-white dark:bg-slate-800 text-primary w-12 h-12 rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all border border-primary/20">
+            <span class="material-icons">expand_less</span>
+        </button>
+    </div>
+</body>
+
+</html>

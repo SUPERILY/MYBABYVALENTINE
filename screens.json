@@ -1,0 +1,32 @@
+{
+    "projectName": "Valentine's App for Karima",
+    "screens": [
+        {
+            "id": "index",
+            "title": "A Heartfelt Greeting",
+            "description": "Welcoming Karima to her special Valentine's gift with an elegant hero section.",
+            "imagePath": "assets/screens/index.png",
+            "width": 1200,
+            "height": 800,
+            "duration": 4
+        },
+        {
+            "id": "love-notes",
+            "title": "Whispers of Love",
+            "description": "An intimate collection of love notes, each capturing a different facet of my affection.",
+            "imagePath": "assets/screens/love-notes.png",
+            "width": 1200,
+            "height": 800,
+            "duration": 4
+        },
+        {
+            "id": "timeline",
+            "title": "Our Beautiful Journey",
+            "description": "Every milestone and memory that led us to where we are today.",
+            "imagePath": "assets/screens/timeline.png",
+            "width": 1200,
+            "height": 800,
+            "duration": 5
+        }
+    ]
+}

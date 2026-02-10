@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>For My Beloved Karima</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#8a1538",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#211116",
+                        "soft-rose": "#fdf2f2",
+                        "blush": "#fce4e4",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #fdf2f2 0%, #fce4e4 100%);
+        }
+        .dark .hero-gradient {
+            background: linear-gradient(135deg, #211116 0%, #3d1a24 100%);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(138, 21, 56, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-100 min-h-screen transition-colors duration-300">
+<!-- Hero Section -->
+<section class="relative hero-gradient overflow-hidden min-h-[70vh] flex items-center justify-center pt-20 pb-32">
+<div class="absolute top-0 left-0 w-full h-full opacity-30 dark:opacity-20 pointer-events-none">
+<div class="absolute top-10 left-10 text-primary/10"><span class="material-icons text-9xl">favorite</span></div>
+<div class="absolute bottom-10 right-10 text-primary/10"><span class="material-icons text-9xl">favorite</span></div>
+<div class="absolute top-1/2 left-1/4 text-primary/5"><span class="material-icons text-7xl">favorite</span></div>
+</div>
+<div class="container mx-auto px-6 text-center relative z-10">
+<div class="mb-8 inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-semibold tracking-widest uppercase">
+                February 14, 2026
+            </div>
+<h1 class="text-6xl md:text-8xl font-bold text-primary mb-6 text-glow leading-tight">
+                For My Beloved <br/> Karima
+            </h1>
+<p class="text-xl md:text-2xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto font-light leading-relaxed">
+                A celebration of the love that fills every day with beauty, grace, and endless joy.
+            </p>
+<div class="mt-12">
+<span class="material-icons text-primary text-4xl animate-bounce">expand_more</span>
+</div>
+</div>
+</section>
+<!-- Navigation Section -->
+<section class="container mx-auto px-6 -mt-24 mb-24">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Love Notes Card -->
+<div class="bg-white dark:bg-gray-800/50 backdrop-blur-sm p-10 rounded-xl border border-primary/10 shadow-xl hover:shadow-2xl transition-all group flex flex-col items-center text-center">
+<div class="w-20 h-20 bg-soft-rose dark:bg-primary/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-icons text-primary text-4xl">history_edu</span>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Love Notes</h3>
+<p class="text-gray-500 dark:text-gray-400 mb-8 flex-grow">Letters written from the heart, capturing the words I hold most dear for you.</p>
+<a href="love-notes.html" class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-lg font-medium transition-colors w-full text-center">
+                    Read Letters
+                </a>
+</div>
+<!-- Our Timeline Card -->
+<div class="bg-white dark:bg-gray-800/50 backdrop-blur-sm p-10 rounded-xl border border-primary/10 shadow-xl hover:shadow-2xl transition-all group flex flex-col items-center text-center">
+<div class="w-20 h-20 bg-soft-rose dark:bg-primary/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-icons text-primary text-4xl">auto_graph</span>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Our Timeline</h3>
+<p class="text-gray-500 dark:text-gray-400 mb-8 flex-grow">A journey through our most beautiful milestones and shared adventures.</p>
+<a href="timeline.html" class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-lg font-medium transition-colors w-full text-center">
+                    View Journey
+                </a>
+</div>
+<!-- Special Moments Card -->
+<div class="bg-white dark:bg-gray-800/50 backdrop-blur-sm p-10 rounded-xl border border-primary/10 shadow-xl hover:shadow-2xl transition-all group flex flex-col items-center text-center">
+<div class="w-20 h-20 bg-soft-rose dark:bg-primary/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-icons text-primary text-4xl">auto_awesome_motion</span>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Special Moments</h3>
+<p class="text-gray-500 dark:text-gray-400 mb-8 flex-grow">A gallery of captured smiles and the quiet magic of our time together.</p>
+<a href="#" class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-lg font-medium transition-colors w-full text-center">
+                    Explore Gallery
+                </a>
+</div>
+</div>
+</section>
+<!-- Featured Quote Section -->
+<section class="container mx-auto px-6 mb-24">
+<div class="bg-soft-rose dark:bg-primary/10 rounded-xl p-12 md:p-20 text-center relative overflow-hidden border border-primary/5">
+<div class="absolute top-0 left-0 w-24 h-24 border-l-4 border-t-4 border-primary/20 rounded-tl-xl m-8"></div>
+<div class="absolute bottom-0 right-0 w-24 h-24 border-r-4 border-b-4 border-primary/20 rounded-br-xl m-8"></div>
+<span class="material-icons text-primary/40 text-6xl mb-8">format_quote</span>
+<blockquote class="text-3xl md:text-4xl font-light italic text-gray-800 dark:text-gray-200 leading-relaxed max-w-4xl mx-auto">
+                "In all the world, there is no heart for me like yours. In all the world, there is no love for you like mine."
+            </blockquote>
+<cite class="block mt-8 text-primary font-semibold tracking-widest uppercase text-sm">— Maya Angelou</cite>
+</div>
+</section>
+<!-- Featured Image Section -->
+<section class="container mx-auto px-6 mb-32">
+<div class="rounded-xl overflow-hidden shadow-2xl h-[500px] relative group">
+<img alt="Romantic rose bouquet" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up of soft pink and red roses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQkggoeILkCCP9A-EoNY1cNTl_gqWu7zFrevePiHCARk1dNIWSM2dtCvvIiQC5EraCrq6UviKFhEea3zkDCLz_HPRHTnW752TYVdeZJ0LALM1DyVQdgUfpOHKXDP4TQ5_50dsTKj4FaOFl8FGVdKsOd6le0wJo_cKUoWjAlVwqcZqKwyLqT6zmKn0hIE0BHcUN0dNarJOHDCZK1yBMZlIzo6B_bXtzeHrlJfqzNZ5Vi2kHsYDUfhdAfXj94ffkIUnkBPcBqmaQLuw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent flex items-end justify-center pb-12">
+<div class="text-center px-6">
+<h4 class="text-white text-3xl font-bold mb-2">Beautiful Memories</h4>
+<p class="text-white/80 font-light">Every petal reminds me of your gentle spirit.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-white dark:bg-background-dark py-12 border-t border-primary/10">
+<div class="container mx-auto px-6 text-center">
+<div class="flex items-center justify-center space-x-6 mb-8">
+<a class="text-primary hover:opacity-70 transition-opacity" href="#">
+<span class="material-icons">favorite</span>
+</a>
+<div class="w-px h-4 bg-primary/30"></div>
+<a class="text-primary hover:opacity-70 transition-opacity" href="#">
+<span class="material-icons">auto_awesome</span>
+</a>
+<div class="w-px h-4 bg-primary/30"></div>
+<a class="text-primary hover:opacity-70 transition-opacity" href="#">
+<span class="material-icons">celebration</span>
+</a>
+</div>
+<p class="text-gray-500 dark:text-gray-400 font-medium">
+                Made with <span class="text-primary mx-1">❤️</span> for Karima • Valentine's Day 2026
+            </p>
+<p class="text-gray-400 dark:text-gray-600 text-xs mt-4 uppercase tracking-[0.2em]">
+                Forever &amp; Always
+            </p>
+</div>
+</footer>
+</body></html>

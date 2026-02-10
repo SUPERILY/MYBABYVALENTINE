@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-burgundy: #8B1538;
+  --color-soft-rose: #E8B4B8;
+  --color-warm-cream: #FAF5F0;
+  --color-rich-charcoal: #2D2D2D;
+  --color-gentle-gray: #6B7280;
+  --color-blush-pink: #FFE5E9;
+  --color-gold-shimmer: #D4AF37;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+}
+
+:root {
+  --background: var(--color-warm-cream);
+  --foreground: var(--color-rich-charcoal);
+  --primary: var(--color-deep-burgundy);
+}
+
+@layer base {
+  body {
+    @apply bg-warm-cream text-rich-charcoal font-sans;
+  }
+}

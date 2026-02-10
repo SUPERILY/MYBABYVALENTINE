@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Love Notes Gallery for Karima</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,600;1,400&amp;family=Playfair+Display:ital,wght@0,700;1,700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#cf1754",
+                        "background-light": "#fcf9f5", // Warm Cream
+                        "background-dark": "#211116",
+                        "soft-rose": "#f3a3b9",
+                        "gentle-gray": "#94a3b8"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .serif-title {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark min-h-screen transition-colors duration-300">
+    <!-- Header Section -->
+    <header class="pt-12 pb-16 px-6 max-w-7xl mx-auto">
+        <nav class="flex items-center justify-between mb-12">
+            <a class="flex items-center text-primary font-display font-medium hover:opacity-80 transition-opacity"
+                href="index.html">
+                <span class="material-icons mr-2">arrow_back</span>
+                Back to Home
+            </a>
+            <div class="hidden md:block">
+                <span class="text-gentle-gray font-display text-sm uppercase tracking-widest">Digital Keepsake
+                    v1.0</span>
+            </div>
+        </nav>
+        <div class="text-center">
+            <h1 class="serif-title text-5xl md:text-6xl text-primary font-bold mb-4">Love Notes for Karima</h1>
+            <div class="w-24 h-1 bg-primary/20 mx-auto rounded-full"></div>
+            <p class="mt-6 text-gentle-gray max-w-lg mx-auto italic">A curated collection of whispered thoughts and
+                cherished moments.</p>
+        </div>
+    </header>
+    <!-- Gallery Grid -->
+    <main class="max-w-7xl mx-auto px-6 pb-24">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+            <!-- Add New Note Placeholder -->
+            <button
+                class="group relative flex flex-col items-center justify-center p-8 bg-transparent border-2 border-dashed border-soft-rose/60 rounded-lg hover:border-primary/40 hover:bg-primary/5 transition-all duration-300 min-h-[280px]">
+                <div
+                    class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+                    <span class="material-icons text-3xl">add</span>
+                </div>
+                <span class="mt-4 font-display text-primary font-medium">Add a new note</span>
+            </button>
+            <!-- Note Card 1 -->
+            <div
+                class="bg-white dark:bg-zinc-900 p-8 rounded-lg shadow-sm border-l-4 border-soft-rose flex flex-col justify-between hover:shadow-md transition-shadow min-h-[280px]">
+                <div class="italic text-lg text-gray-700 dark:text-zinc-300 leading-relaxed font-display">
+                    "Every moment with you feels like a page from a book I never want to finish reading. You are my
+                    favorite story, Karima."
+                </div>
+                <div class="mt-8 pt-4 border-t border-gray-100 dark:border-zinc-800 flex justify-between items-center">
+                    <span class="text-xs uppercase tracking-widest text-gentle-gray">From Yours Truly</span>
+                    <span class="text-xs text-gentle-gray">Oct 14, 2023</span>
+                </div>
+            </div>
+            <!-- Note Card 2 -->
+            <div
+                class="bg-white dark:bg-zinc-900 p-8 rounded-lg shadow-sm border-l-4 border-soft-rose flex flex-col justify-between hover:shadow-md transition-shadow min-h-[280px]">
+                <div class="italic text-lg text-gray-700 dark:text-zinc-300 leading-relaxed font-display">
+                    "Just thinking about your smile today. It's the only light I need to get through the busiest of
+                    days."
+                </div>
+                <div class="mt-8 pt-4 border-t border-gray-100 dark:border-zinc-800 flex justify-between items-center">
+                    <span class="text-xs uppercase tracking-widest text-gentle-gray">In Motion</span>
+                    <span class="text-xs text-gentle-gray">Oct 12, 2023</span>
+                </div>
+            </div>
+            <!-- Note Card 3 (With subtle image/pattern hint) -->
+            <div
+                class="bg-white dark:bg-zinc-900 p-8 rounded-lg shadow-sm border-l-4 border-soft-rose flex flex-col justify-between hover:shadow-md transition-shadow min-h-[280px] relative overflow-hidden">
+                <div class="italic text-lg text-gray-700 dark:text-zinc-300 leading-relaxed font-display z-10">
+                    "Remember that coffee shop in the rain? I still taste the hazelnut and feel the warmth of your hand
+                    in mine."
+                </div>
+                <div
+                    class="mt-8 pt-4 border-t border-gray-100 dark:border-zinc-800 flex justify-between items-center z-10">
+                    <span class="text-xs uppercase tracking-widest text-gentle-gray">Memories</span>
+                    <span class="text-xs text-gentle-gray">Sept 28, 2023</span>
+                </div>
+            </div>
+            <!-- Note Card 4 -->
+            <div
+                class="bg-white dark:bg-zinc-900 p-8 rounded-lg shadow-sm border-l-4 border-soft-rose flex flex-col justify-between hover:shadow-md transition-shadow min-h-[280px]">
+                <div class="italic text-lg text-gray-700 dark:text-zinc-300 leading-relaxed font-display">
+                    "You make the ordinary feel extraordinary just by being yourself. Thank you for being you."
+                </div>
+                <div class="mt-8 pt-4 border-t border-gray-100 dark:border-zinc-800 flex justify-between items-center">
+                    <span class="text-xs uppercase tracking-widest text-gentle-gray">Gratitude</span>
+                    <span class="text-xs text-gentle-gray">Sept 21, 2023</span>
+                </div>
+            </div>
+            <!-- Note Card 5 -->
+            <div
+                class="bg-white dark:bg-zinc-900 p-8 rounded-lg shadow-sm border-l-4 border-soft-rose flex flex-col justify-between hover:shadow-md transition-shadow min-h-[280px]">
+                <div class="italic text-lg text-gray-700 dark:text-zinc-300 leading-relaxed font-display">
+                    "I find pieces of you in every beautiful song I hear. It's like the world is trying to remind me of
+                    how lucky I am."
+                </div>
+                <div class="mt-8 pt-4 border-t border-gray-100 dark:border-zinc-800 flex justify-between items-center">
+                    <span class="text-xs uppercase tracking-widest text-gentle-gray">Lyrics</span>
+                    <span class="text-xs text-gentle-gray">Sept 15, 2023</span>
+                </div>
+            </div>
+            <!-- Note Card 6 -->
+            <div
+                class="bg-white dark:bg-zinc-900 p-8 rounded-lg shadow-sm border-l-4 border-soft-rose flex flex-col justify-between hover:shadow-md transition-shadow min-h-[280px]">
+                <div class="italic text-lg text-gray-700 dark:text-zinc-300 leading-relaxed font-display">
+                    "To the woman who changed everything. My heart is forever yours."
+                </div>
+                <div class="mt-8 pt-4 border-t border-gray-100 dark:border-zinc-800 flex justify-between items-center">
+                    <span class="text-xs uppercase tracking-widest text-gentle-gray">Forever</span>
+                    <span class="text-xs text-gentle-gray">Aug 30, 2023</span>
+                </div>
+            </div>
+            <!-- Note Card 7 -->
+            <div
+                class="bg-white dark:bg-zinc-900 p-8 rounded-lg shadow-sm border-l-4 border-soft-rose flex flex-col justify-between hover:shadow-md transition-shadow min-h-[280px]">
+                <div class="italic text-lg text-gray-700 dark:text-zinc-300 leading-relaxed font-display">
+                    "Can't wait for our next adventure. The destination doesn't matter as long as you're the one sitting
+                    next to me."
+                </div>
+                <div class="mt-8 pt-4 border-t border-gray-100 dark:border-zinc-800 flex justify-between items-center">
+                    <span class="text-xs uppercase tracking-widest text-gentle-gray">Travel</span>
+                    <span class="text-xs text-gentle-gray">Aug 22, 2023</span>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Minimalist Footer -->
+    <footer class="mt-auto py-12 border-t border-primary/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div
+                class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-8 text-sm text-gentle-gray font-display">
+                <a class="hover:text-primary transition-colors" href="index.html">Home</a>
+                <span class="hidden md:inline text-gray-300">|</span>
+                <a class="hover:text-primary transition-colors" href="#">About</a>
+                <span class="hidden md:inline text-gray-300">|</span>
+                <a class="hover:text-primary transition-colors" href="#">Archive</a>
+                <span class="hidden md:inline text-gray-300">|</span>
+                <a class="hover:text-primary transition-colors" href="#">Contact</a>
+            </div>
+            <div class="mt-8 text-center text-xs text-gentle-gray/60 tracking-widest uppercase">
+                © 2023 Dedicated to Karima
+            </div>
+        </div>
+    </footer>
+    <!-- Decorative Elements (Abstract Patterns) -->
+    <div class="fixed bottom-0 left-0 -z-10 opacity-10 pointer-events-none">
+        <img class="w-64 h-64 object-contain" data-alt="Subtle pink abstract floral pattern background"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZ17sF15mSnRKSr7LtOvpQrqsdqH87TmwR_EsaGODnmA6HVjNUjCai0lALoDtEwvpbry2Figxas4ApUQkS5lUVV9urHNy6qc2T_2Smr24HMp2Qkd0mVrRT-rSCl7mCuQ15hSE36UXbQpZa2EjfNLc1hakbfrKKAOxhjQD8VuEb_L5AWxE2hBMtgDcfvaQPpGOPLexzIQc2cVHVgo1_TdrLufc4ih0mgfNrdn7boPoBu7cfN4U2mf6AUvl4UresGK4wScEtyo7p5jY" />
+    </div>
+    <div class="fixed top-0 right-0 -z-10 opacity-10 pointer-events-none rotate-180">
+        <img class="w-96 h-96 object-contain" data-alt="Soft watercolor burgundy swirl pattern"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfLYWs_z2NtTShSGMP38DyQKEUfX9Sqd6T3q-rusBcP5NcvfbzdNwnvPv0QpuWbZGxPFlwxadUY1i9tOKgPrSpumEuk8hIsGNxgwgCcY970FcfY7B5JENJxChOrYYi0PvOgXOdvIuP7iAE3wtndT9KRTJlBQn2xMVGRT5E-RATwZtvIESBMFvb5WUSsvFKHHLb0t6dozPJB1PoZkRvNVHxl7flbWM0TPBgVozTX2ZGtbDnrTo__zWu_8iaKNLv6uS2KdG_AGMz7_Y" />
+    </div>
+</body>
+
+</html>
